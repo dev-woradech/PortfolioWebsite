@@ -331,7 +331,7 @@ export const portfolioData = {
     line: "0618138787",
     location: "Don Mueang, Bangkok, Thailand",
     gpa: "3.88",
-    github: "https://github.com/woradech-dev",
+    github: "https://github.com/dev-woradech",
     facebook: "https://www.facebook.com/MiwWoradech",
     linkedin: "https://www.linkedin.com/in/woradech-dev/",
     resumePdfUrl: "./resume.html",

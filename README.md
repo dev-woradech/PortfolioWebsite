@@ -1,6 +1,6 @@
 # Woradech Ardvichai (Drop) — Developer Portfolio
 
-> **🌐 Live Website**: [https://woradech-dev.github.io/PortfolioWebsite/](https://woradech-dev.github.io/PortfolioWebsite/)  
+> **🌐 Live Website**: [https://dev-woradech.github.io/PortfolioWebsite/](https://dev-woradech.github.io/PortfolioWebsite/)  
 > เว็บไซต์ Portfolio & Interactive Resume รวบรวมผลงานการพัฒนาเว็บแอปพลิเคชัน สถาปัตยกรรมระบบ และงานจริงระดับ Production
 
 ---
@@ -20,7 +20,7 @@
 
 ## 🏛️ โครงสร้างของ Portfolio (5 เสาหลัก)
 
-สามารถเข้าชมเนื้อหา รายละเอียดสถาปัตยกรรม Live Demo และสไลด์นำเสนอทั้งหมดได้บน [เว็บไซต์จริง](https://woradech-dev.github.io/PortfolioWebsite/):
+สามารถเข้าชมเนื้อหา รายละเอียดสถาปัตยกรรม Live Demo และสไลด์นำเสนอทั้งหมดได้บน [เว็บไซต์จริง](https://dev-woradech.github.io/PortfolioWebsite/):
 
 1. **01 Hero & Overview** — แนะนำตัวตน, สถานะความพร้อมรับงาน, สถิติสำคัญ และรองรับสลับธีม Dark/Light พร้อม 2 ภาษา (TH/EN)
 2. **02 About Me & Strengths** — เส้นทางการเรียนรู้ และแนวคิดการแก้ปัญหาด้วย Automation & Software Engineering
@@ -41,10 +41,10 @@
 
 ## 📬 ช่องทางการติดต่อ (Contact)
 
-- **Portfolio**: [https://woradech-dev.github.io/PortfolioWebsite/](https://woradech-dev.github.io/PortfolioWebsite/)
+- **Portfolio**: [https://dev-woradech.github.io/PortfolioWebsite/](https://dev-woradech.github.io/PortfolioWebsite/)
 - **Email**: `woradech.ard115@gmail.com`
 - **Facebook**: [facebook.com/MiwWoradech](https://www.facebook.com/MiwWoradech) (Woradech M. Ardvichai)
-- **GitHub**: [github.com/woradech-dev](https://github.com/woradech-dev)
+- **GitHub**: [github.com/dev-woradech](https://github.com/dev-woradech)
 - **LinkedIn**: [linkedin.com/in/woradech-dev](https://www.linkedin.com/in/woradech-dev/)
 
 ---

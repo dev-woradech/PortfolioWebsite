@@ -244,12 +244,12 @@ export const projectsList = [
     },
     tech: ["React", "Node.js", "Express", "REST API", "Figma", "GPS Geolocation", "JavaScript"],
     github: "",
-    demo: "https://woradech-dev.github.io/_SlideMe/",
+    demo: "https://dev-woradech.github.io/_SlideMe/",
     demoLabel: {
       th: "ทดลองคลิกเล่น (Frontend ฝั่งลูกค้า)",
       en: "Customer App (Frontend UI Only)",
     },
-    extraLink: "https://woradech-dev.github.io/_SlideMeDriver/",
+    extraLink: "https://dev-woradech.github.io/_SlideMeDriver/",
     extraLinkLabel: {
       th: "ทดลองคลิกเล่น (Frontend ฝั่งคนขับ)",
       en: "Driver App (Frontend UI Only)",
@@ -292,7 +292,7 @@ export const projectsList = [
     },
     tech: ["JavaScript", "HTML5 Canvas", "Data Structures", "CSS3"],
     github: "",
-    demo: "https://woradech-dev.github.io/SpaceGameProject/home",
+    demo: "https://dev-woradech.github.io/SpaceGameProject/home",
     demoLabel: {
       th: "ทดลองเล่นเกมจริง (Play Game)",
       en: "Play Live Game",
