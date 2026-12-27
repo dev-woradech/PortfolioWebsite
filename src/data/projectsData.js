@@ -94,6 +94,53 @@ export const projectsList = [
   },
 
   {
+    id: "tidin-ai",
+    isFeatured: false,
+    category: "ai",
+    thumbnail: "./projects/tidin-ai.png",
+    title: {
+      th: "@TidinAI: ระบบประเมินราคาที่ดินด้วย AI และแผนที่ GIS ในเขตกรุงเทพมหานคร",
+      en: "@TidinAI: Smart Land Valuation AI & Interactive GIS Platform for Bangkok",
+    },
+    tagline: {
+      th: "แพลตฟอร์มเว็บและโมเดล LightGBM สำหรับประเมินราคาที่ดิน กทม. จากการปักหมุดและวาดขอบเขตบนแผนที่โดยไม่ต้องใช้โฉนด",
+      en: "Full-stack GIS web platform and LightGBM regression pipeline estimating Bangkok land prices from map pins and drawn polygons without title deeds.",
+    },
+    role: {
+      th: "ร่วมพัฒนาโครงงานปริญญานิพนธ์ (ทีม 3 คน) ด้านสถาปัตยกรรม Full-Stack Web Application, Spatial Pipeline (pyproj + STRtree), โมเดล Machine Learning และระบบ Deploy",
+      en: "Co-developed 4th-year Senior Project (team of 3) covering Full-Stack Web Architecture, Spatial Pipeline (pyproj + STRtree), ML modeling, and cloud deployment.",
+    },
+    outcome: {
+      th: "พัฒนาและ Deploy ครบทั้งระบบ (Frontend + FastAPI Backend + Supabase PostgreSQL) บนชุดข้อมูล 282,161 แปลงใน 4 เขตตัวแทน กทม. พร้อมเปรียบเทียบ 6 โมเดลและอธิบายผลด้วย SHAP",
+      en: "Built and deployed end-to-end (React + FastAPI + Supabase PostgreSQL) over 282,161 parcels across 4 representative Bangkok districts, benchmarking 6 ML models with SHAP explainability.",
+    },
+    problem: {
+      th: "ข้อมูลที่ดินภาครัฐกระจัดกระจายอยู่หลายหน่วยงาน ระบบค้นหาเดิมต้องมีเลขโฉนดหรือเลขระวาง และรอบประเมินทุก 4 ปีไม่ทันต่อการขยายตัวของรถไฟฟ้าและผังเมือง",
+      en: "Government land data is fragmented across agencies, legacy search requires title deed numbers, and 4-year appraisal cycles lag behind transit and zoning changes.",
+    },
+    solution: {
+      th: "รวมข้อมูลพิกัดแปลงที่ดิน ระยะรถไฟฟ้า BTS/MRT ถนนสายหลัก และผังเมือง (FAR/OSR) เทรนโมเดล LightGBM ทำนายราคาต่อตารางวา พร้อมหน้าแผนที่ Interactive GIS ปักหมุดและวาดแปลงคำนวณไร่-งาน-วา อัตโนมัติ",
+      en: "Unified cadastral coordinates, BTS/MRT proximity, major roads, and BMA zoning (FAR/OSR) into a LightGBM pipeline with an interactive GIS map for pin prediction and polygon area calculation in Thai Rai-Ngan-Sq.Wah units.",
+    },
+    tech: ["React", "Python", "FastAPI", "LightGBM", "SHAP", "GIS / GeoJSON", "Supabase PostgreSQL", "Tailwind CSS"],
+    github: "https://github.com/dev-woradech/tidinai-frontend",
+    demo: "https://at-tidin-ai.pages.dev/",
+    demoLabel: {
+      th: "ทดลองใช้งานจริง (Live Web App)",
+      en: "Try Live Web App",
+    },
+    extraLink: "https://www.tiktok.com/@woradech.ardvicha/video/7713848229418290439",
+    extraLinkLabel: {
+      th: "ดูวิดีโอสาธิต (TikTok)",
+      en: "Watch Demo Video (TikTok)",
+    },
+    slideLink: "https://canva.link/maurqts6fzj9844",
+    slideLabel: {
+      th: "สไลด์นำเสนอ (Canva)",
+      en: "Slide Presentation (Canva)",
+    },  },
+
+  {
     id: "pha-thai-ai",
     isFeatured: false,
     category: "ai",
@@ -302,40 +349,6 @@ export const projectsList = [
       th: "สไลด์นำเสนอ (Canva)",
       en: "Slide Presentation (Canva)",
     },
-  },
-
-  {
-    id: "tidin-ai",
-    isFeatured: false,
-    category: "ai",
-    thumbnail: "",
-    title: {
-      th: "@TidinAI: ระบบประเมินราคาที่ดินด้วย AI และแผนที่ GIS ในเขตกรุงเทพมหานคร",
-      en: "@TidinAI: Smart Land Valuation AI & Interactive GIS Platform for Bangkok",
-    },
-    tagline: {
-      th: "แพลตฟอร์มเว็บและโมเดล LightGBM สำหรับประเมินราคาที่ดิน กทม. จากการปักหมุดและวาดขอบเขตบนแผนที่โดยไม่ต้องใช้โฉนด",
-      en: "Full-stack GIS web platform and LightGBM regression pipeline estimating Bangkok land prices from map pins and drawn polygons without title deeds.",
-    },
-    role: {
-      th: "ร่วมพัฒนาโครงงานปริญญานิพนธ์ (ทีม 3 คน) ด้านสถาปัตยกรรม Full-Stack Web Application, Spatial Pipeline (pyproj + STRtree), โมเดล Machine Learning และระบบ Deploy",
-      en: "Co-developed 4th-year Senior Project (team of 3) covering Full-Stack Web Architecture, Spatial Pipeline (pyproj + STRtree), ML modeling, and cloud deployment.",
-    },
-    outcome: {
-      th: "พัฒนาและ Deploy ครบทั้งระบบ (Frontend + FastAPI Backend + Supabase PostgreSQL) บนชุดข้อมูล 282,161 แปลงใน 4 เขตตัวแทน กทม. พร้อมเปรียบเทียบ 6 โมเดลและอธิบายผลด้วย SHAP",
-      en: "Built and deployed end-to-end (React + FastAPI + Supabase PostgreSQL) over 282,161 parcels across 4 representative Bangkok districts, benchmarking 6 ML models with SHAP explainability.",
-    },
-    problem: {
-      th: "ข้อมูลที่ดินภาครัฐกระจัดกระจายอยู่หลายหน่วยงาน ระบบค้นหาเดิมต้องมีเลขโฉนดหรือเลขระวาง และรอบประเมินทุก 4 ปีไม่ทันต่อการขยายตัวของรถไฟฟ้าและผังเมือง",
-      en: "Government land data is fragmented across agencies, legacy search requires title deed numbers, and 4-year appraisal cycles lag behind transit and zoning changes.",
-    },
-    solution: {
-      th: "รวมข้อมูลพิกัดแปลงที่ดิน ระยะรถไฟฟ้า BTS/MRT ถนนสายหลัก และผังเมือง (FAR/OSR) เทรนโมเดล LightGBM ทำนายราคาต่อตารางวา พร้อมหน้าแผนที่ Interactive GIS ปักหมุดและวาดแปลงคำนวณไร่-งาน-วา อัตโนมัติ",
-      en: "Unified cadastral coordinates, BTS/MRT proximity, major roads, and BMA zoning (FAR/OSR) into a LightGBM pipeline with an interactive GIS map for pin prediction and polygon area calculation in Thai Rai-Ngan-Sq.Wah units.",
-    },
-    tech: ["React", "Python", "FastAPI", "LightGBM", "SHAP", "GIS / GeoJSON", "Supabase PostgreSQL", "Tailwind CSS"],
-    github: "https://github.com/dev-woradech/tidinai-frontend",
-    demo: "",
   },
 
   {
