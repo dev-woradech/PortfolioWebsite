@@ -149,7 +149,7 @@ export const experienceData = {
         role: "Website Manager & Technical Maintainer",
         client: "Anona-event",
         eventName: "ForumXtra Platform",
-        aboutEvent: "ForumXtra is an end-to-end event tech ecosystem developed by ANONA House designed to streamline hybrid conferences—spanning registration landing pages, QR smart check-in, AskEvent live Q&A, and cloud video streaming.",
+        aboutEvent: "ForumXtra is an end-to-end event tech ecosystem developed by ANONA House designed to streamline hybrid conferences, spanning registration landing pages, QR smart check-in, AskEvent live Q&A, and cloud video streaming.",
         challenge: "Ensuring 24/7 high-availability infrastructure, handling concurrent traffic bursts during national events, and rapid delivery of bespoke modules for diverse conference themes.",
         description: "Entrusted with overall platform management and technical operations for ForumXtra, specialized in hybrid medical and scientific conferences.",
         highlights: [
@@ -185,13 +185,13 @@ export const experienceData = {
         client: "Anona-event & ThaiHealth / TRC",
         eventName: "23rd National Conference on Tobacco and Health",
         aboutEvent: "National conference held at Grand Richmond Hotel celebrating TRC's 20th anniversary under the theme 'UNMASKING THE APPEAL', gathering hundreds of medical experts, policymakers, and academics.",
-        challenge: "Manual check-in and certificate distribution previously caused massive queues; required seamless end-to-end automation from door entry to certificate delivery.",
+        challenge: "Manual check-in and certificate distribution previously caused massive queues; required automated end-to-end processing from door entry to certificate delivery.",
         description: "Delivered digital event operations for hundreds of medical and academic participants.",
         highlights: [
           "QR Code powered E-Ticket check-in verification reducing lobby wait times",
           "Dynamic invitation letter generator producing custom certified PDFs",
           "Automated E-Certificate generation and delivery triggered upon post-event survey submission",
-          "LINE Official Account and landing page for seamless registration"
+          "LINE Official Account and landing page for online registration"
         ],
         link: "",
         tags: ["E-Ticket QR Code", "Automated E-Certificate", "LINE OA", "Dynamic PDF Generation"]

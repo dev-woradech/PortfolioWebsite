@@ -25,6 +25,8 @@ export default function Navbar({ lang, setLang, theme, toggleTheme, data, person
               <img
                 src="./favicon.png"
                 alt="Woradech Mascot"
+                width={36}
+                height={36}
                 className="w-full h-full object-cover p-0.5 group-hover:scale-110 transition-transform duration-300"
               />
             </div>
@@ -107,12 +109,14 @@ export default function Navbar({ lang, setLang, theme, toggleTheme, data, person
         <div className="flex items-center gap-1.5 lg:hidden">
           <button
             onClick={toggleTheme}
+            aria-label="Toggle dark/light mode"
             className="p-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 md:hidden"
           >
             {theme === 'dark' ? <Sun className="w-4 h-4 text-amber-400" /> : <Moon className="w-4 h-4 text-indigo-600" />}
           </button>
           <button
             onClick={() => setLang(lang === 'th' ? 'en' : 'th')}
+            aria-label="Switch language"
             className="px-2 py-1 rounded-lg text-xs font-bold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 md:hidden"
           >
             {lang === 'th' ? 'EN' : 'TH'}
@@ -130,7 +134,7 @@ export default function Navbar({ lang, setLang, theme, toggleTheme, data, person
 
       {/* Mobile Drawer Menu */}
       {mobileMenuOpen && (
-        <div className="sm:hidden px-4 pt-3 pb-6 bg-white dark:bg-[#0E1526] border-b border-slate-200 dark:border-slate-800 space-y-3">
+        <div className="lg:hidden px-4 pt-3 pb-6 bg-white dark:bg-[#0E1526] border-b border-slate-200 dark:border-slate-800 space-y-3">
           <div className="flex flex-col space-y-2">
             {navLinks.map((link) => (
               <a

@@ -115,7 +115,6 @@ export default function Projects({ data, lang }) {
           <div className="mb-12">
             <div className="rounded-3xl p-6 sm:p-8 md:p-10 bg-gradient-to-br from-white via-cyan-50/20 to-slate-50 dark:from-[#0E1628] dark:via-[#0B1323] dark:to-[#080D18] border-2 border-cyan-500/40 dark:border-cyan-500/30 shadow-2xl relative overflow-hidden group">
               {/* Background ambient glow */}
-              <div className="absolute -top-24 -right-24 w-96 h-96 bg-cyan-500/10 dark:bg-cyan-500/15 rounded-full blur-3xl pointer-events-none"></div>
 
               <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
                 {/* Left Column: Thumbnail */}
@@ -123,6 +122,8 @@ export default function Projects({ data, lang }) {
                   <div className="w-full aspect-video rounded-2xl overflow-hidden bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-lg relative">
                     <img
                       src={featuredProject.thumbnail}
+                      width={640}
+                      height={360}
                       alt={resolveText(featuredProject.title)}
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                     />
@@ -274,6 +275,8 @@ export default function Projects({ data, lang }) {
                     <div className="w-full h-48 sm:h-52 rounded-xl overflow-hidden mb-5 bg-slate-900 border border-slate-200 dark:border-slate-800 relative">
                       <img
                         src={project.thumbnail}
+                        width={640}
+                        height={360}
                         alt={title}
                         className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                         onError={(e) => {

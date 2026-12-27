@@ -1,8 +1,9 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { ArrowDown, Github, Mail, Sparkles, Award, Layers, Bot } from 'lucide-react';
 
 export default function Hero({ data, personal }) {
   const t = data.hero;
+  const [imgError, setImgError] = useState(false);
 
   return (
     <section id="top" className="relative pt-12 pb-16 md:pt-20 md:pb-24 overflow-hidden">
@@ -86,15 +87,22 @@ export default function Hero({ data, personal }) {
                 
                 {/* Photo */}
                 <div className="relative aspect-square w-full overflow-hidden bg-slate-900">
+                  {imgError ? (
+                    <div className="w-full h-full flex flex-col items-center justify-center text-slate-300 bg-slate-900" role="img" aria-label={personal.name}>
+                      <span className="text-6xl font-extrabold tracking-tight">WA</span>
+                      <span className="text-sm font-mono mt-1">{personal.nickname}</span>
+                    </div>
+                  ) : (
                   <img
                     src="./profile.jpg"
                     alt={personal.name}
+                    width={400}
+                    height={400}
+                    fetchPriority="high"
                     className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700"
-                    onError={(e) => {
-                      e.target.onerror = null;
-                      e.target.src = "https://images.unsplash.com/photo-1534972195531-a756b1126975?w=600&auto=format&fit=crop&q=80";
-                    }}
+                    onError={() => setImgError(true)}
                   />
+                  )}
                   
                   {/* Subtle Sci-Fi Overlay Grid & Scanline aesthetic */}
                   <div className="absolute inset-0 bg-gradient-to-t from-[#0E1628] via-transparent to-transparent opacity-80" />
