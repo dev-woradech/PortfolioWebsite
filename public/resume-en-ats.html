@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume - Woradech Ardvichai</title>
+  <style>
+    :root { --fs: 10pt; --lh: 1.28; --accent: #0e7490; --accent-dark: #164e63; --tint: #ecfeff; }
+    @page { size: A4 portrait; margin: 12mm 14mm; }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      font-family: Arial, Helvetica, "Liberation Sans", sans-serif;
+      font-size: var(--fs);
+      line-height: var(--lh);
+      color: #111;
+      background: #d8dde3;
+    }
+    .toolbar {
+      display: flex; justify-content: center; gap: 12px; padding: 10px;
+    }
+    .toolbar button {
+      font: inherit; font-size: 10pt; padding: 6px 14px; cursor: pointer;
+      border: 1px solid #333; background: #fff; border-radius: 4px;
+    }
+    .page {
+      width: 210mm; height: 297mm; margin: 0 auto 16px;
+      padding: 12mm 14mm; background: #fff; overflow: hidden;
+      box-shadow: 0 2px 12px rgba(0,0,0,.25);
+    }
+    h1 { font-size: 18pt; margin: 0 0 2pt; letter-spacing: .5pt; color: var(--accent-dark); }
+    .title { font-weight: bold; margin: 0 0 3pt; color: var(--accent); }
+    .contact { margin: 0 0 6pt; }
+    h2 {
+      font-size: 10.5pt; margin: 8pt 0 3pt; padding: 1.5pt 0 1.5pt 6pt;
+      border-bottom: 1.5px solid var(--accent); border-left: 4pt solid var(--accent);
+      background: var(--tint); color: var(--accent-dark);
+      text-transform: uppercase; letter-spacing: .4pt;
+    }
+    h3 { font-size: var(--fs); margin: 5pt 0 0; color: var(--accent-dark); }
+    p { margin: 0 0 2pt; }
+    .meta { margin: 0 0 1.5pt; }
+    ul { margin: 1.5pt 0 2pt; padding-left: 14pt; }
+    li { margin: 0 0 1pt; }
+    a { color: var(--accent); text-decoration: none; }
+    li::marker { color: var(--accent); }
+    header { display: flex; justify-content: space-between; align-items: flex-start; gap: 12pt; }
+    .photo { flex: 0 0 auto; width: 26mm; height: 26mm; object-fit: cover; object-position: top;
+      border-radius: 6pt; border: 1.5px solid var(--accent); }
+    * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    @media print {
+      body { background: #fff; }
+      .toolbar { display: none; }
+      .page { box-shadow: none; margin: 0; width: auto; height: 273mm; padding: 0; break-after: page; }
+      .page:last-child { break-after: auto; }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar"><button onclick="window.print()">Print / Save as PDF (A4)</button></div>
+
+  <div class="page">
+
+    <header>
+      <div>
+      <h1>WORADECH ARDVICHAI</h1>
+      <p class="title">Full-Stack Developer | Backend Developer | AI &amp; Automation Engineer</p>
+      <p class="contact">
+        Don Mueang, Bangkok, Thailand<br>
+        Phone: 061-813-8787 | Email: <a href="mailto:woradech.ard115@gmail.com">woradech.ard115@gmail.com</a><br>
+        GitHub: <a href="https://github.com/dev-woradech">https://github.com/dev-woradech</a><br>
+        LinkedIn: <a href="https://www.linkedin.com/in/woradech-dev/">https://www.linkedin.com/in/woradech-dev/</a><br>
+        Portfolio: <a href="https://dev-woradech.github.io/PortfolioWebsite/">https://dev-woradech.github.io/PortfolioWebsite/</a>
+      </p>
+      </div>
+      <img class="photo" src="./profile-cutout.png" alt="Woradech Ardvichai">
+    </header>
+
+    <section>
+      <h2>Professional Summary</h2>
+      <p>Third-year Computer Science student at Sripatum University with a GPA of 3.88 and First-Class Honors. Experienced in developing and maintaining production web applications for organizations and large-scale events. Skilled in full-stack development using PHP, Node.js, React, C#, and FastAPI, as well as workflow automation, AI integration, and real-time web applications. Seeking a cooperative education (Co-op) opportunity to contribute technical skills and gain further professional experience.</p>
+    </section>
+
+    <section>
+      <h2>Career Objective</h2>
+      <p>Seeking a Co-op position in Full-Stack Development, Backend Development, or Automation Engineering. Available to start in January 2027.</p>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <p><strong>Sripatum University (SPU)</strong><br>
+      Faculty of Information Technology<br>
+      B.Sc. in Computer Science and Software Innovation — Third-Year Student<br>
+      GPA: 3.88 | First-Class Honors</p>
+    </section>
+
+    <section>
+      <h2>Technical Skills</h2>
+      <p><strong>Programming Languages:</strong> PHP, JavaScript (ES6+), Python, C# (.NET), SQL</p>
+      <p><strong>Web Development &amp; Frameworks:</strong> React, Node.js (Express), Tailwind CSS, FastAPI, ASP.NET Core, Socket.io</p>
+      <p><strong>AI &amp; Automation:</strong> n8n, LINE Official Account (LINE OA), LINE LIFF, Retrieval-Augmented Generation (RAG), Google Gemini AI, OCR APIs</p>
+      <p><strong>Databases &amp; Development Tools:</strong> MySQL, MongoDB, Git, GitHub, Postman, Figma</p>
+    </section>
+
+    <section>
+      <h2>Professional Experience</h2>
+
+      <h3>Lead Full-Stack Web Developer &amp; System Architect</h3>
+      <p class="meta"><strong>24th National Academic Conference on Tobacco Control</strong><br>
+      Thai Health Promotion Foundation (ThaiHealth), Tobacco Control Research and Knowledge Management Center, and Ramathibodi Hospital<br>
+      <em>August 2026</em></p>
+      <ul>
+        <li>Developed an all-in-one hybrid community platform supporting both on-site and online participants.</li>
+        <li>Implemented real-time voting integrated with live streaming.</li>
+        <li>Developed an AI-powered photo gallery that allows participants to search for event photos using selfies.</li>
+        <li>Implemented an e-ticketing system with QR code check-in.</li>
+      </ul>
+      <p><strong>Technologies:</strong> PHP, MySQL, Real-Time Voting, AI-Powered Photo Search, QR Code Ticketing</p>
+
+      <h3>Website Manager &amp; Technical Maintainer</h3>
+      <p class="meta"><strong>ForumXtra Platform &amp; Anona-event Corporate Websites</strong><br>
+      <em>April 2026 – Present</em></p>
+      <ul>
+        <li>Manage and maintain the ForumXtra seminar platform and the Anona-event corporate website, built with PHP and MySQL.</li>
+        <li>Maintain server stability during high-traffic events.</li>
+        <li>Customize and maintain event-specific website modules.</li>
+        <li>Manage SSL certificates and DNS configurations to support website availability and security.</li>
+      </ul>
+      <p><strong>Technologies:</strong> PHP, MySQL, Website Maintenance, Event Modules, Server Management, SSL, DNS</p>
+
+    </section>
+
+  </div>
+
+  <div class="page">
+
+    <section>
+      <h2 style="margin-top:0">Professional Experience (continued)</h2>
+
+      <h3>Full-Stack Developer &amp; Automation Engineer</h3>
+      <p class="meta"><strong>EGAT DIGIWAR Season 7 — Electricity Generating Authority of Thailand (EGAT)</strong><br>
+      <em>November 2025</em></p>
+      <ul>
+        <li>Developed a competition submission system and a judging system for four judges.</li>
+        <li>Implemented real-time score aggregation and live score displays for the final event.</li>
+        <li>Automated data synchronization with Google Sheets API.</li>
+        <li>Supported communication workflows using LINE Official Account broadcasts.</li>
+      </ul>
+      <p><strong>Technologies:</strong> Real-Time Scoring, Google Sheets API, LINE Official Account</p>
+    </section>
+
+    <section>
+      <h2>Key Projects</h2>
+
+      <h3>SlipScan AI — Automated Expense Tracking via LINE</h3>
+      <ul>
+        <li>Designed a serverless automation pipeline using n8n and LINE Official Account webhooks.</li>
+        <li>Integrated OCR and Google Gemini AI to extract transaction information and classify amounts, categories, and merchants into structured JSON.</li>
+        <li>Automated data storage in Google Sheets and Google Drive.</li>
+        <li>Developed a LINE LIFF web application supporting create, read, update, and delete (CRUD) operations.</li>
+      </ul>
+      <p><strong>Technologies:</strong> n8n, Google Gemini AI, OCR, LINE Messaging API, LINE LIFF, Google Sheets API</p>
+
+      <h3>PHA-THAI AI — Thai Textile Heritage Knowledge Platform</h3>
+      <ul>
+        <li>Developed a Retrieval-Augmented Generation (RAG) system to provide information about traditional Thai textile patterns and weaving techniques across Thailand's 76 provinces.</li>
+        <li>Integrated PyThaiNLP, a vector database, and retrieval-based responses to improve the relevance of AI-generated information.</li>
+        <li>Implemented a refusal policy to reduce unsupported answers and prevent responses outside the system's intended scope.</li>
+        <li>Designed the project to support the preservation of Thai textile heritage and contribute to SDG 8 and SDG 11.</li>
+      </ul>
+      <p><strong>Technologies:</strong> Python, RAG, FastAPI, React, Vector Database, PyThaiNLP</p>
+
+      <h3>Thamsod (ถามสด) — Real-Time Interactive Q&amp;A Platform</h3>
+      <ul>
+        <li>Developed a single-page application for real-time audience interaction during seminars.</li>
+        <li>Implemented bidirectional communication using React and Socket.io.</li>
+        <li>Built three interfaces: a host dashboard for session control and question moderation, a guest interface for anonymous questions and upvoting, and a presentation viewer for displaying questions live on a projector.</li>
+      </ul>
+      <p><strong>Technologies:</strong> React, Node.js, Express, Socket.io, MongoDB, Tailwind CSS</p>
+    </section>
+
+    <section>
+      <h2>Core Strengths</h2>
+      <ul>
+        <li><strong>Fast Learner:</strong> Quickly learns new technologies and development tools.</li>
+        <li><strong>Problem Solver:</strong> Troubleshoots and resolves issues in production environments.</li>
+        <li><strong>Clean Code:</strong> Focuses on code readability, maintainability, and scalability.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Languages</h2>
+      <ul>
+        <li><strong>Thai:</strong> Native</li>
+        <li><strong>English:</strong> Intermediate</li>
+      </ul>
+    </section>
+
+  </div>
+</body>
+</html>

@@ -166,7 +166,7 @@ export const projectsList = [
       en: "Engineered a reactive single-page application using React, Vite, Node.js, Express, MongoDB, and Socket.io enabling anonymous inquiry submissions, instant upvoting, and moderator workflows with live presentation displays.",
     },
     tech: ["React", "Node.js", "Express", "Socket.io", "MongoDB", "Tailwind CSS", "JWT", "Vite"],
-    github: "",
+    github: "https://github.com/dev-woradech/ThamsodProject_Frontend",
     demo: "https://thamsod.pages.dev/",
     demoLabel: {
       th: "ทดลองใช้งานจริง (Live Demo)",
@@ -243,7 +243,7 @@ export const projectsList = [
       en: "Constructed dual customer and driver application workflows backed by Node.js and REST APIs, incorporating GPS-based dispatching, upfront transparent fare calculation, real-time status telemetry, and driver review systems.",
     },
     tech: ["React", "Node.js", "Express", "REST API", "Figma", "GPS Geolocation", "JavaScript"],
-    github: "",
+    github: "https://github.com/dev-woradech/SlideMe",
     demo: "https://dev-woradech.github.io/_SlideMe/",
     demoLabel: {
       th: "ทดลองคลิกเล่น (Frontend ฝั่งลูกค้า)",
@@ -291,7 +291,7 @@ export const projectsList = [
       en: "Implemented an arcade-style space puzzle game utilizing core computer science data structures including Queues for number buffering, Recursion for projectile trajectories, and dynamic scoring timers.",
     },
     tech: ["JavaScript", "HTML5 Canvas", "Data Structures", "CSS3"],
-    github: "",
+    github: "https://github.com/dev-woradech/SpaceGameProject",
     demo: "https://dev-woradech.github.io/SpaceGameProject/home",
     demoLabel: {
       th: "ทดลองเล่นเกมจริง (Play Game)",
@@ -302,5 +302,73 @@ export const projectsList = [
       th: "สไลด์นำเสนอ (Canva)",
       en: "Slide Presentation (Canva)",
     },
+  },
+
+  {
+    id: "tidin-ai",
+    isFeatured: false,
+    category: "ai",
+    thumbnail: "",
+    title: {
+      th: "@TidinAI: ระบบประเมินราคาที่ดินด้วย AI และแผนที่ GIS ในเขตกรุงเทพมหานคร",
+      en: "@TidinAI: Smart Land Valuation AI & Interactive GIS Platform for Bangkok",
+    },
+    tagline: {
+      th: "แพลตฟอร์มเว็บและโมเดล LightGBM สำหรับประเมินราคาที่ดิน กทม. จากการปักหมุดและวาดขอบเขตบนแผนที่โดยไม่ต้องใช้โฉนด",
+      en: "Full-stack GIS web platform and LightGBM regression pipeline estimating Bangkok land prices from map pins and drawn polygons without title deeds.",
+    },
+    role: {
+      th: "ร่วมพัฒนาโครงงานปริญญานิพนธ์ (ทีม 3 คน) ด้านสถาปัตยกรรม Full-Stack Web Application, Spatial Pipeline (pyproj + STRtree), โมเดล Machine Learning และระบบ Deploy",
+      en: "Co-developed 4th-year Senior Project (team of 3) covering Full-Stack Web Architecture, Spatial Pipeline (pyproj + STRtree), ML modeling, and cloud deployment.",
+    },
+    outcome: {
+      th: "พัฒนาและ Deploy ครบทั้งระบบ (Frontend + FastAPI Backend + Supabase PostgreSQL) บนชุดข้อมูล 282,161 แปลงใน 4 เขตตัวแทน กทม. พร้อมเปรียบเทียบ 6 โมเดลและอธิบายผลด้วย SHAP",
+      en: "Built and deployed end-to-end (React + FastAPI + Supabase PostgreSQL) over 282,161 parcels across 4 representative Bangkok districts, benchmarking 6 ML models with SHAP explainability.",
+    },
+    problem: {
+      th: "ข้อมูลที่ดินภาครัฐกระจัดกระจายอยู่หลายหน่วยงาน ระบบค้นหาเดิมต้องมีเลขโฉนดหรือเลขระวาง และรอบประเมินทุก 4 ปีไม่ทันต่อการขยายตัวของรถไฟฟ้าและผังเมือง",
+      en: "Government land data is fragmented across agencies, legacy search requires title deed numbers, and 4-year appraisal cycles lag behind transit and zoning changes.",
+    },
+    solution: {
+      th: "รวมข้อมูลพิกัดแปลงที่ดิน ระยะรถไฟฟ้า BTS/MRT ถนนสายหลัก และผังเมือง (FAR/OSR) เทรนโมเดล LightGBM ทำนายราคาต่อตารางวา พร้อมหน้าแผนที่ Interactive GIS ปักหมุดและวาดแปลงคำนวณไร่-งาน-วา อัตโนมัติ",
+      en: "Unified cadastral coordinates, BTS/MRT proximity, major roads, and BMA zoning (FAR/OSR) into a LightGBM pipeline with an interactive GIS map for pin prediction and polygon area calculation in Thai Rai-Ngan-Sq.Wah units.",
+    },
+    tech: ["React", "Python", "FastAPI", "LightGBM", "SHAP", "GIS / GeoJSON", "Supabase PostgreSQL", "Tailwind CSS"],
+    github: "https://github.com/dev-woradech/tidinai-frontend",
+    demo: "",
+  },
+
+  {
+    id: "dropai-discord-bot",
+    isFeatured: false,
+    category: "ai",
+    thumbnail: "",
+    title: {
+      th: "Drop AI: Discord Bot ผู้ช่วยแชท AI พร้อม Function Calling และเครื่องเล่นเพลง Lavalink",
+      en: "Drop AI: Persona-Driven Discord AI Assistant with Function Calling & Lavalink Music",
+    },
+    tagline: {
+      th: "บอท Discord พัฒนาด้วย Python และ Gemini AI รองรับห้องคุยแยก 1-ต่อ-1, Agent Tools, Web Scraping, ความจำระยะยาวบน Firestore และระบบเล่นเพลง Lavalink v4",
+      en: "Python & Gemini AI Discord bot supporting 1-on-1 session threads, function-calling tools, web scraping, Firestore memory checkpoints, and Lavalink v4 audio playback.",
+    },
+    role: {
+      th: "ออกแบบและพัฒนาคนเดียวทั้งหมด (Solo Developer) ทั้งระบบ Persona, Agent Function Calling, การจัดเก็บความจำบน Firestore, Lavalink Music Engine และการทำ Container ด้วย Docker",
+      en: "Solo Developer: architected persona prompt system, AI agent function calling, Firestore conversation checkpoints, Lavalink v4 music player, and Docker packaging.",
+    },
+    outcome: {
+      th: "รวมความสามารถด้าน AI Agent, การสลับโมเดลแบบ Real-time (/switchmodel) และการจัดการหน่วยความจำแบบ Checkpoint ลดการใช้ Token ไว้ในบอทตัวเดียวที่ใช้งานได้จริงบน Discord",
+      en: "Combined AI agent tooling, real-time model switching (/switchmodel), and token-efficient Firestore checkpoints into a single production Discord bot.",
+    },
+    problem: {
+      th: "บอทแชททั่วไปมักตอบแบบกว้างๆ ขาดบริบทต่อเนื่องเมื่อคุยยาว และไม่สามารถเรียกใช้เครื่องมือเสริมหรือดึงข้อมูลจากลิงก์เว็บในห้องแชทได้พร้อมกัน",
+      en: "Generic chat bots lose context over long threads, lack persona consistency, and cannot invoke external tools or inspect shared web links inline.",
+    },
+    solution: {
+      th: "พัฒนาด้วย Python และ Gemini AI พร้อม Slash Commands เปิด Thread แยกเซสชัน (/new_session), Function Calling (สภาพอากาศ, เวลา, คำนวณ, Ping/Uptime, Web Scraping), สรุปความจำลง Firestore และเชื่อมต่อ Wavelink/Lavalink v4 สำหรับเล่นเพลง",
+      en: "Built with Python and Gemini AI featuring isolated thread sessions (/new_session), function calling (weather, time, math, uptime/ping, web scraping), Firestore memory checkpoints, and Wavelink/Lavalink v4 music controls.",
+    },
+    tech: ["Python", "Discord.py", "Google Gemini AI", "Firestore", "Lavalink v4", "Docker"],
+    github: "",
+    demo: "",
   },
 ];

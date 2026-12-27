@@ -1,0 +1,557 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Woradech Ardvichai — Full-Stack Developer, Backend Developer, AI and Automation Engineer.">
+  <title>Woradech Ardvichai | Software Engineer Resume</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    @page {
+      size: A4 portrait;
+      margin: 0;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    .page-container {
+      width: 210mm;
+      min-height: 297mm;
+      height: 297mm;
+    }
+
+    @media print {
+      body {
+        background: white !important;
+        padding: 0 !important;
+      }
+
+      .no-print {
+        display: none !important;
+      }
+
+      .page-container {
+        width: 210mm !important;
+        height: 297mm !important;
+        min-height: 297mm !important;
+        margin: 0 !important;
+        padding: 6mm 7mm !important;
+        box-shadow: none !important;
+        overflow: hidden !important;
+      }
+
+      a {
+        color: inherit !important;
+        text-decoration: none !important;
+      }
+    }
+  </style>
+</head>
+
+<body class="bg-slate-200 py-6 text-slate-800 font-sans antialiased flex flex-col items-center min-h-screen">
+
+  <!-- Screen controls -->
+  <div class="no-print mb-4 flex flex-wrap items-center justify-center gap-3 bg-white px-5 py-3 rounded-2xl shadow-lg border border-slate-300">
+    <span class="text-xs font-semibold text-slate-700">
+      A4 Resume · English Version
+    </span>
+
+    <button
+      onclick="window.print()"
+      class="px-4 py-2 bg-cyan-600 hover:bg-cyan-700 text-white text-xs font-semibold rounded-xl shadow transition"
+    >
+      Print / Save as PDF
+    </button>
+
+    <a
+      href="./cv.html"
+      class="px-3 py-2 bg-indigo-50 hover:bg-indigo-100 text-indigo-700 text-xs font-semibold rounded-xl border border-indigo-200"
+    >
+      Full CV
+    </a>
+
+    <a
+      href="./index.html"
+      class="px-3 py-2 bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-semibold rounded-xl"
+    >
+      Portfolio
+    </a>
+  </div>
+
+  <!-- A4 resume page -->
+  <main id="resume-page"
+    class="page-container bg-white shadow-2xl overflow-hidden flex flex-col p-7 sm:p-8">
+
+    <!-- Header -->
+    <header class="flex items-center justify-between gap-4 pb-3 border-b border-slate-200">
+
+      <div class="flex-1 min-w-0">
+        <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
+          Woradech Ardvichai
+        </h1>
+
+        <p class="text-xs font-bold text-cyan-600 tracking-wide uppercase mt-1">
+          Full-Stack Developer · Backend Developer · AI &amp; Automation Engineer
+        </p>
+
+        <p class="text-[10px] text-slate-600 mt-2 leading-relaxed">
+          Third-year Computer Science student at Sripatum University with a
+          GPA of 3.88. Experienced in developing production web applications,
+          real-time systems, AI-powered tools, and workflow automation using
+          PHP, Node.js, React, C#, FastAPI, and n8n.
+        </p>
+      </div>
+
+      <!-- Keep profile-cutout.png in the same folder -->
+      <div class="w-24 h-24 shrink-0 rounded-2xl overflow-hidden bg-slate-100 p-1 border-2 border-cyan-500/30">
+        <img
+          src="./profile-cutout.png"
+          alt="Woradech Ardvichai"
+          class="w-full h-full object-cover object-top rounded-xl"
+        >
+      </div>
+    </header>
+
+    <!-- Contact information -->
+    <section class="flex flex-wrap items-center gap-x-4 gap-y-2 py-2 border-b border-slate-100 text-[9px] text-slate-700">
+
+      <a href="tel:0618138787" class="font-medium">
+        Phone: 061-813-8787
+      </a>
+
+      <a href="mailto:woradech.ard115@gmail.com" class="font-medium">
+        woradech.ard115@gmail.com
+      </a>
+
+      <a href="https://github.com/dev-woradech" target="_blank" rel="noopener noreferrer">
+        GitHub
+      </a>
+
+      <a href="https://www.linkedin.com/in/woradech-dev/" target="_blank" rel="noopener noreferrer">
+        LinkedIn
+      </a>
+
+      <span>Don Mueang, Bangkok, Thailand</span>
+    </section>
+
+    <!-- Main two-column layout -->
+    <div class="grid grid-cols-12 gap-4 mt-3 flex-1">
+
+      <!-- Left column -->
+      <aside class="col-span-4 space-y-3 border-r border-slate-200 pr-3">
+
+        <!-- Career objective -->
+        <section class="bg-gradient-to-br from-cyan-50 to-indigo-50 p-2.5 rounded-xl border border-cyan-200">
+          <h2 class="text-[10px] font-bold text-cyan-800 uppercase tracking-wider">
+            Career Objective
+          </h2>
+
+          <p class="text-[10px] font-bold text-slate-900 mt-1">
+            Co-op Internship
+          </p>
+
+          <p class="text-[9px] text-slate-700 mt-1">
+            Target roles: Full-Stack Development, Backend Development, and Automation.
+          </p>
+
+          <p class="text-[9px] text-slate-700 mt-1">
+            Available from January 2027.
+          </p>
+        </section>
+
+        <!-- Education -->
+        <section>
+          <h2 class="text-[11px] font-extrabold uppercase tracking-wider text-cyan-700 mb-1.5">
+            Education
+          </h2>
+
+          <div class="bg-slate-50 p-2.5 rounded-xl border border-slate-200">
+            <h3 class="text-[11px] font-bold text-slate-900">
+              Sripatum University
+            </h3>
+
+            <p class="text-[9px] text-slate-600 mt-1">
+              Faculty of Information Technology
+            </p>
+
+            <p class="text-[9px] text-slate-600 mt-1 leading-relaxed">
+              B.Sc. in Computer Science and Software Innovation
+            </p>
+
+            <p class="text-[9px] text-slate-600 mt-1">
+              Third-year student
+            </p>
+
+            <div class="mt-2 inline-block px-2 py-1 rounded-md bg-emerald-50 text-emerald-700 border border-emerald-200 text-[9px] font-bold">
+              GPA: 3.88
+            </div>
+          </div>
+        </section>
+
+        <!-- Technical skills -->
+        <section>
+          <h2 class="text-[11px] font-extrabold uppercase tracking-wider text-cyan-700 mb-2">
+            Technical Skills
+          </h2>
+
+          <div class="space-y-2">
+
+            <div>
+              <h3 class="text-[9px] font-semibold text-slate-500 uppercase mb-1">
+                Languages
+              </h3>
+              <div class="flex flex-wrap gap-1">
+                <span class="skill">PHP</span>
+                <span class="skill">JavaScript ES6+</span>
+                <span class="skill">Python</span>
+                <span class="skill">C# / .NET</span>
+                <span class="skill">SQL</span>
+              </div>
+            </div>
+
+            <div>
+              <h3 class="text-[9px] font-semibold text-slate-500 uppercase mb-1">
+                Frameworks
+              </h3>
+              <div class="flex flex-wrap gap-1">
+                <span class="skill">React</span>
+                <span class="skill">Node.js / Express</span>
+                <span class="skill">Tailwind CSS</span>
+                <span class="skill">FastAPI</span>
+                <span class="skill">ASP.NET Core</span>
+                <span class="skill">Socket.io</span>
+              </div>
+            </div>
+
+            <div>
+              <h3 class="text-[9px] font-semibold text-slate-500 uppercase mb-1">
+                AI &amp; Automation
+              </h3>
+              <div class="flex flex-wrap gap-1">
+                <span class="skill">n8n</span>
+                <span class="skill">LINE OA / LIFF</span>
+                <span class="skill">RAG</span>
+                <span class="skill">Gemini AI</span>
+                <span class="skill">OCR APIs</span>
+              </div>
+            </div>
+
+            <div>
+              <h3 class="text-[9px] font-semibold text-slate-500 uppercase mb-1">
+                Tools &amp; Databases
+              </h3>
+              <div class="flex flex-wrap gap-1">
+                <span class="skill">MySQL</span>
+                <span class="skill">MongoDB</span>
+                <span class="skill">Git / GitHub</span>
+                <span class="skill">Postman</span>
+                <span class="skill">Figma</span>
+                <span class="skill">Google Sheets API</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Languages -->
+        <section>
+          <h2 class="text-[11px] font-extrabold uppercase tracking-wider text-cyan-700 mb-1.5">
+            Languages
+          </h2>
+
+          <div class="space-y-1.5 text-[9px]">
+            <div class="flex justify-between gap-1 bg-slate-50 px-2 py-1.5 rounded-lg">
+              <span class="font-semibold">Thai</span>
+              <span class="text-cyan-700 font-bold">Native</span>
+            </div>
+
+            <div class="flex justify-between gap-1 bg-slate-50 px-2 py-1.5 rounded-lg">
+              <span class="font-semibold">English</span>
+              <span class="text-slate-600">Intermediate</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- Core strengths -->
+        <section>
+          <h2 class="text-[11px] font-extrabold uppercase tracking-wider text-cyan-700 mb-1.5">
+            Core Strengths
+          </h2>
+
+          <ul class="space-y-1.5 text-[9px] text-slate-600 leading-relaxed">
+            <li>
+              <strong class="text-slate-800">Fast Learner:</strong>
+              Learns new technologies and tools quickly.
+            </li>
+            <li>
+              <strong class="text-slate-800">Problem Solver:</strong>
+              Troubleshoots and resolves production issues.
+            </li>
+            <li>
+              <strong class="text-slate-800">Clean Code:</strong>
+              Values maintainable and well-structured code.
+            </li>
+          </ul>
+        </section>
+      </aside>
+
+      <!-- Right column -->
+      <div class="col-span-8 space-y-3">
+
+        <!-- Work experience -->
+        <section>
+          <h2 class="text-[11px] font-extrabold uppercase tracking-wider text-cyan-700 mb-2">
+            Work Experience
+          </h2>
+
+          <!-- Experience 1 -->
+          <article class="mb-2 pb-2 border-b border-slate-100">
+            <div class="flex items-start justify-between gap-2">
+              <div>
+                <h3 class="text-[10px] font-bold text-slate-900">
+                  Lead Full-Stack Web Developer &amp; System Architect
+                </h3>
+
+                <p class="text-[9px] font-semibold text-cyan-700 mt-0.5">
+                  24th National Academic Conference on Tobacco Control
+                </p>
+              </div>
+
+              <time class="text-[8px] text-slate-400 whitespace-nowrap">
+                Aug 2026
+              </time>
+            </div>
+
+            <p class="text-[9px] text-slate-600 mt-1 leading-relaxed">
+              Developed an all-in-one hybrid community platform for on-site
+              and online attendees. Implemented real-time voting during live
+              streams, an AI-assisted photo gallery with selfie-based photo
+              search, and QR-code e-ticketing and check-in.
+            </p>
+
+            <p class="text-[8px] text-slate-500 mt-1">
+              <strong>Technologies:</strong>
+              PHP, MySQL, Real-Time Voting, AI Photo Search, QR E-Ticketing
+            </p>
+          </article>
+
+          <!-- Experience 2 -->
+          <article class="mb-2 pb-2 border-b border-slate-100">
+            <div class="flex items-start justify-between gap-2">
+              <div>
+                <h3 class="text-[10px] font-bold text-slate-900">
+                  Website Manager &amp; Technical Maintainer
+                </h3>
+
+                <p class="text-[9px] font-semibold text-cyan-700 mt-0.5">
+                  ForumXtra Platform &amp; Anona-event Websites
+                </p>
+              </div>
+
+              <time class="text-[8px] text-slate-400 whitespace-nowrap">
+                Apr 2026–Present
+              </time>
+            </div>
+
+            <p class="text-[9px] text-slate-600 mt-1 leading-relaxed">
+              Manage and maintain the ForumXtra seminar platform and the
+              anona-event.com corporate website built with PHP and MySQL.
+              Maintain server stability during high-traffic events, customize
+              event modules, and manage SSL certificates and DNS settings.
+            </p>
+
+            <p class="text-[8px] text-slate-500 mt-1">
+              <strong>Technologies:</strong>
+              PHP, MySQL, Platform Management, Event Modules, SSL, DNS
+            </p>
+          </article>
+
+          <!-- Experience 3 -->
+          <article class="mb-1 pb-1">
+            <div class="flex items-start justify-between gap-2">
+              <div>
+                <h3 class="text-[10px] font-bold text-slate-900">
+                  Full-Stack Developer &amp; Automation Engineer
+                </h3>
+
+                <p class="text-[9px] font-semibold text-cyan-700 mt-0.5">
+                  EGAT DIGIWAR Season 7
+                </p>
+              </div>
+
+              <time class="text-[8px] text-slate-400 whitespace-nowrap">
+                Nov 2025
+              </time>
+            </div>
+
+            <p class="text-[9px] text-slate-600 mt-1 leading-relaxed">
+              Developed a competition submission system and a scoring
+              platform for four judges. Implemented real-time score
+              aggregation and display for the final event, automated
+              data synchronization with Google Sheets API, and supported
+              LINE Official Account broadcasts.
+            </p>
+
+            <p class="text-[8px] text-slate-500 mt-1">
+              <strong>Technologies:</strong>
+              Real-Time Scoring, Google Sheets API, LINE OA
+            </p>
+          </article>
+        </section>
+
+        <!-- Projects -->
+        <section>
+          <h2 class="text-[11px] font-extrabold uppercase tracking-wider text-cyan-700 mb-2">
+            Key Software Projects
+          </h2>
+
+          <!-- Project 1 -->
+          <article class="mb-2 pb-2 border-b border-slate-100">
+            <div class="flex items-start justify-between gap-2">
+              <h3 class="text-[10px] font-bold text-slate-900">
+                SlipScan AI — Automated Expense Recording
+              </h3>
+
+              <span class="text-[8px] font-semibold text-purple-700 bg-purple-50 px-1 py-0.5 rounded whitespace-nowrap">
+                AI Automation
+              </span>
+            </div>
+
+            <p class="text-[9px] text-slate-600 mt-1 leading-relaxed">
+              Built a serverless n8n workflow connected to a LINE Official
+              Account webhook. Used OCR and Google Gemini AI to extract
+              transaction information and classify amounts, categories,
+              and merchants into structured JSON. Automated storage in
+              Google Sheets and Google Drive, with a LINE LIFF application
+              for creating, viewing, updating, and deleting records.
+            </p>
+
+            <p class="text-[8px] text-slate-500 mt-1">
+              <strong>Technologies:</strong>
+              n8n, Google Gemini AI, OCR, LINE Messaging API, LIFF, Google Sheets API
+            </p>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="mb-2 pb-2 border-b border-slate-100">
+            <div class="flex items-start justify-between gap-2">
+              <h3 class="text-[10px] font-bold text-slate-900">
+                PHA-THAI AI — Thai Textile Knowledge Platform
+              </h3>
+
+              <span class="text-[8px] font-semibold text-cyan-700 bg-cyan-50 px-1 py-0.5 rounded whitespace-nowrap">
+                RAG Pipeline
+              </span>
+            </div>
+
+            <p class="text-[9px] text-slate-600 mt-1 leading-relaxed">
+              Developed a retrieval-augmented generation (RAG) platform
+              focused on Thai textile knowledge across 76 provinces.
+              Combined PyThaiNLP, a vector database, and a refusal policy
+              to reduce unsupported AI responses and keep answers within
+              the intended knowledge domain. Supports the preservation of
+              local textile patterns, weaving techniques, and OTOP knowledge,
+              aligned with SDGs 8 and 11.
+            </p>
+
+            <p class="text-[8px] text-slate-500 mt-1">
+              <strong>Technologies:</strong>
+              Python, RAG, FastAPI, React, Vector Database, PyThaiNLP
+            </p>
+          </article>
+
+          <!-- Project 3 -->
+          <article>
+            <div class="flex items-start justify-between gap-2">
+              <h3 class="text-[10px] font-bold text-slate-900">
+                Thamsod — Real-Time Interactive Q&amp;A Platform
+              </h3>
+
+              <span class="text-[8px] font-semibold text-blue-700 bg-blue-50 px-1 py-0.5 rounded whitespace-nowrap">
+                Real-Time Web App
+              </span>
+            </div>
+
+            <p class="text-[9px] text-slate-600 mt-1 leading-relaxed">
+              Built a real-time single-page application using React and
+              Socket.io for interactive seminar sessions. Includes a host
+              interface for session management and question moderation,
+              a guest interface for anonymous QR-code-based submissions
+              and upvoting, and a presentation view for displaying questions
+              live on a projector screen.
+            </p>
+
+            <p class="text-[8px] text-slate-500 mt-1">
+              <strong>Technologies:</strong>
+              React, Node.js, Express, Socket.io, MongoDB, Tailwind CSS
+            </p>
+          </article>
+        </section>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="mt-3 pt-2 border-t border-slate-200 flex flex-wrap items-center justify-between gap-1 text-[8px] text-slate-500">
+      <div>
+        Portfolio:
+        <a href="https://dev-woradech.github.io/PortfolioWebsite/"
+           target="_blank" rel="noopener noreferrer"
+           class="text-cyan-700 font-medium">
+          dev-woradech.github.io/PortfolioWebsite
+        </a>
+      </div>
+
+      <div>
+        LinkedIn:
+        <a href="https://www.linkedin.com/in/woradech-dev/"
+           target="_blank" rel="noopener noreferrer"
+           class="text-cyan-700 font-medium">
+          linkedin.com/in/woradech-dev
+        </a>
+      </div>
+
+      <div>
+        Updated 2026 · Woradech Ardvichai
+      </div>
+    </footer>
+  </main>
+
+  <style>
+    .skill {
+      display: inline-block;
+      padding: 2px 5px;
+      background: #f1f5f9;
+      color: #334155;
+      border-radius: 4px;
+      font-size: 8px;
+      font-weight: 500;
+      border: 1px solid #e2e8f0;
+    }
+  </style>
+
+</body>
+</html>

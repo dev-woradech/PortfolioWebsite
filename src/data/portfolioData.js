@@ -335,6 +335,7 @@ export const portfolioData = {
     facebook: "https://www.facebook.com/MiwWoradech",
     linkedin: "https://www.linkedin.com/in/woradech-dev/",
     resumePdfUrl: "./resume.html",
+    resumeEnPdfUrl: "./resume-en.html",
     cvPdfUrl: "./cv.html",
   }
 };
